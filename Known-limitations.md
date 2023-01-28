@@ -1,8 +1,6 @@
 ## Detection
 
-### Value modifiers
-
-(ref. https://sigmahq.github.io/sigma-specification/Sigma_specification.html#value-modifiers)
+### [Value modifiers](https://sigmahq.github.io/sigma-specification/Sigma_specification.html#value-modifiers)
 
 The following value modifiers are not supported.
 
@@ -22,15 +20,11 @@ In other words, the following value modifiers are supported.
 - startswith
 - re
 
-### Timeframe
-
-(ref. https://sigmahq.github.io/sigma-specification/Sigma_specification.html#timeframe)
+### [Timeframe](https://sigmahq.github.io/sigma-specification/Sigma_specification.html#timeframe)
 
 Timeframe is not supported
 
-## Condition
-
-(ref. https://sigmahq.github.io/sigma-specification/Sigma_specification.html#condition)
+## [Condition](https://sigmahq.github.io/sigma-specification/Sigma_specification.html#condition)
 
 The following expressions are not supported.
 
